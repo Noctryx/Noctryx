@@ -1,74 +1,46 @@
 <p align="center">
-  <img src="https://github.com/Noctryx/Noctryx/blob/main/Noctryx-banner.png" />
+  <img src="./Noctryx-banner.png" alt="Noctryx" width="100%" />
 </p>
-<h3 align="center">Building in silence • Learning with intent • Growing without shortcuts</h3>
+
+<h1 align="center">Hi, I'm Venky 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+Full+Stack+Developer;Artificial+Intelligence+Explorer;DSA+%7C+Open+Source+%7C+Project+Builder;Consistency+over+intensity" />
+  <a href="https://noctryx.me"><strong>Explore my portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/venky1814">LinkedIn</a> ·
+  <a href="mailto:venky18142007@gmail.com">Email me</a>
 </p>
 
----
+I'm a computer science student building full-stack web apps and exploring applied AI. I like working on tools that help people decide what to do next, from prioritizing a city's maintenance reports to planning a day's tasks.
 
-## ⚔️ CURRENT MISSION
+## 🚀 Featured projects
 
-- 🎓 Computer Science Student
-- 🌱 Currently mastering **Full Stack Web Development + DSA**
-- 🤖 Exploring **Artificial Intelligence, LLMs, and Open Source**
-- 🚀 Building real projects consistently
-- 📚 Documenting my growth one commit at a time
+| Project | What I built | Stack |
+| --- | --- | --- |
+| [CivicPulse AI](https://github.com/Noctryx/civicpulse-ai) | A map and reporting dashboard that helps municipal teams prioritize incidents reported by residents. Built for VIBE2SHIP. | React, TypeScript, Firebase, Gemini, Google Maps |
+| [VenkyOS](https://github.com/Noctryx/venky-os) | A personal dashboard for recurring tasks, progress charts, and syncing across devices. | JavaScript, Supabase, Chart.js |
+| [Engineer360](https://github.com/Noctryx/Engineer360) | A dashboard for engineering students to track career readiness alongside signs of burnout. | JavaScript, FastAPI, SQLite |
+| [Noctryx](https://github.com/Noctryx/noctryx-portfolio) | An RPG portfolio where switching character classes changes which skills and projects you see first. | React, Vite, Tailwind CSS, Framer Motion |
 
----
+## ⚔️ What I'm practicing
 
-## 🧠 TECH ARSENAL
+I use [dsa-practice](https://github.com/Noctryx/dsa-practice) to work through data structures and algorithms in C++. You'll find recursion exercises, array problems, and solutions that use sorting.
+
+## 🐍 Contribution trail
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Noctryx/Noctryx/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="A snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/Noctryx/Noctryx/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<details>
+<summary>GitHub stats, streak, and languages</summary>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nodejs,cpp,python,git,github,vscode,mysql,firebase&perline=6" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Noctryx&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Venky's GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noctryx&theme=tokyonight&hide_border=true" height="170" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctryx&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages across public repositories" />
 </p>
 
----
+</details>
 
-## 🚀 FEATURED BUILD ZONE
-
-### 🔹 Web Development Journey
-Repositories containing frontend experiments, responsive websites, JavaScript DOM projects, and full-stack learning builds.
-
-### 🔹 DSA Archive
-Structured C++ problem solving, algorithms, patterns, linked lists, recursion, trees, and more.
-
-### 🔹 AI Exploration Lab
-Hands-on beginner experiments with machine learning, Python, APIs, and intelligent systems.
-
-### 🔹 Open Source Preparation
-Contribution practice, Git/GitHub workflows, collaborative coding discipline.
-
----
-
-## 📊 GITHUB INTELLIGENCE
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Noctryx&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noctryx&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noctryx&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🐍 CONTRIBUTION TRACE
-
-![snake gif](https://github.com/Noctryx/Noctryx/blob/output/github-contribution-grid-snake-dark.svg)
----
-
-## 🌐 CONNECT NODE
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/venky1814"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> •
-  <a href="https://www.noctryx.me"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a> •
-  <a href="mailto:venky18142007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> •
-</p>
-
----
-
-<h3 align="center">"Consistency builds what motivation only imagines."</h3>
+<p align="center"><em>Building in silence • Learning with intent • Growing without shortcuts</em></p>
